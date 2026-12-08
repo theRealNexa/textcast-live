@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TextCast",
+  "version": "1.1.0",
+  "description": "Share the current tab's text live to your TextCast viewer",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icon.png", "48": "icon.png", "128": "icon.png" }
+  },
+  "icons": { "16": "icon.png", "48": "icon.png", "128": "icon.png" },
+  "background": { "service_worker": "background.js" }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">TEXT<span>CAST</span></div>
+  <div class="ws-badge">
+    <div class="ws-dot" id="ws-dot"></div>
+    <span id="ws-label">off</span>
+  </div>
+</div>
+
+<div class="body">
+  <button class="share-btn" id="share-btn">▶ Share this tab</button>
+  <div class="status-text" id="status-text">Not sharing</div>
+
+  <div class="divider"></div>
+
+  <div class="field">
+    <label>Server URL</label>
+    <input type="text" id="server-url" placeholder="wss://your-domain.com" />
+  </div>
+  <div class="field">
+    <label>Sender token</label>
+    <input type="password" id="sender-token" placeholder="from your server's SENDER_TOKEN" autocomplete="off" />
+  </div>
+  <button class="save-btn" id="save-btn">Save</button>
+
+  <div class="info">Only the tab you click "Share" on is read.<br/>Text is checked every 2 seconds.</div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
